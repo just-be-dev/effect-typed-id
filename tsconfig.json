@@ -35,7 +35,7 @@
       {
         "name": "@effect/language-service",
         "diagnosticSeverity": {
-          // Effect 4.1 marks effect/crypto and PlatformError as unstable; there
+          // Effect 4.1+ (still in 4.2) marks effect/crypto and PlatformError as unstable; there
           // is no stable alternative for secure randomness yet.
           "unstableApiUsage": "message"
         }

@@ -41,9 +41,9 @@
   },
   "devDependencies": {
     "@effect/language-service": "^0.87.5",
-    "@effect/tsgo": "^0.67.4",
+    "@effect/tsgo": "^0.74.1",
     "@types/bun": "latest",
-    "effect": "^4.1.2",
+    "effect": "^4.2.0",
     "effect-solutions": "^0.5.3",
     "typescript": "7.0.2"
   }
